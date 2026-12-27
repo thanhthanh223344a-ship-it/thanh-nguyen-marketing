@@ -6,56 +6,91 @@
   <title>Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</title>
   <style>
     :root {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --text: #f3f5f8;
-      --muted: #a6b0c0;
-      --accent: #e0a96d;
-      --border: #262b36;
+      /* Tone màu hồng trắng hiện đại, tinh tế */
+      --bg: #fff5f7;          /* Nền hồng phấn siêu nhạt */
+      --surface: #ffffff;     /* Thẻ màu trắng tinh */
+      --text: #3b1d2e;        /* Chữ nâu mận đậm dễ đọc, sang trọng */
+      --muted: #7a5468;       /* Chữ phụ hồng xám dịu */
+      --accent: #ec4899;      /* Điểm nhấn hồng tươi (Pink 500) */
+      --accent-dark: #db2777; /* Hồng đậm khi hover */
+      --accent-soft: #fce7f3; /* Nền badge hồng nhạt */
+      --border: #f3d1e0;      /* Đường viền hồng pastel */
+      --shadow: 0 10px 30px rgba(236, 72, 153, 0.08);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
     }
+
     .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 72px; }
+
     header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
-      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 18px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
     }
-    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: 0.02em; }
-    .contact-top { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.92rem; color: var(--muted); }
-    .hero { padding: 56px 0 40px; }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.04em; color: var(--accent-dark); }
+    .contact-top { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+
+    .hero { padding: 56px 0 36px; text-align: left; }
     .badge {
-      display: inline-block; padding: 4px 12px; border-radius: 999px;
-      background: rgba(224, 169, 109, 0.14); color: var(--accent);
-      font-size: 0.85rem; margin-bottom: 16px;
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent-dark);
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+      border: 1px solid var(--border);
     }
-    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.18; margin-bottom: 16px; }
-    .lead { color: var(--muted); max-width: 68ch; font-size: 1.05rem; margin-bottom: 28px; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.2; margin-bottom: 16px; color: var(--text); }
+    .lead { color: var(--muted); max-width: 68ch; font-size: 1.06rem; margin-bottom: 28px; }
+
     .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn {
-      display: inline-block; padding: 12px 20px; border-radius: 10px;
+      display: inline-block; padding: 12px 22px; border-radius: 12px;
       text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      transition: all 0.2s ease;
     }
-    .btn-primary { background: var(--accent); color: #141210; }
-    .btn-ghost { border: 1px solid var(--border); color: var(--text); }
+    .btn-primary {
+      background: var(--accent); color: #ffffff;
+      box-shadow: 0 6px 18px rgba(236, 72, 153, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-ghost {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-dark); }
+
     section { margin-top: 48px; }
-    h2 { font-size: 1.4rem; margin-bottom: 18px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    h2 { font-size: 1.45rem; margin-bottom: 18px; color: var(--text); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
     .card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; padding: 20px;
+      border-radius: 16px; padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--accent); }
-    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--accent-dark); }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
     .card ul { padding-left: 18px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+
     .cta-box {
-      margin-top: 52px; padding: 28px; border-radius: 16px;
-      background: var(--surface); border: 1px solid var(--accent);
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      margin-top: 52px; padding: 30px; border-radius: 20px;
+      background: var(--surface); border: 2px solid var(--accent);
+      box-shadow: var(--shadow);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
+    }
+    .cta-box h3 { color: var(--accent-dark); font-size: 1.25rem; margin-bottom: 4px; }
+
+    footer {
+      margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.88rem;
     }
   </style>
 </head>
@@ -65,7 +100,7 @@
       <div class="brand">THANH NGUYỄN</div>
       <div class="contact-top">
         <span>Hotline: 0904345198</span>
-        <span>Zalo: 09344500899</span>
+        <span>Zalo: 0934450089</span>
         <span>thanhthanh223344a@gmail.com</span>
       </div>
     </header>
@@ -80,7 +115,7 @@
           Homestay, Thời trang/Đồng phục và Làm đẹp.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://zalo.me/09344500899" target="_blank" rel="noopener">Nhắn Zalo nhận tư vấn</a>
+          <a class="btn btn-primary" href="https://zalo.me/0934450089" target="_blank" rel="noopener">Nhắn Zalo nhận tư vấn</a>
           <a class="btn btn-ghost" href="tel:0904345198">Gọi 0904345198</a>
         </div>
       </section>
@@ -138,6 +173,10 @@
         <a class="btn btn-primary" href="mailto:thanhthanh223344a@gmail.com">Gửi email trao đổi</a>
       </div>
     </main>
+
+    <footer>
+      © 2026 Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI
+    </footer>
   </div>
 </body>
 </html>
