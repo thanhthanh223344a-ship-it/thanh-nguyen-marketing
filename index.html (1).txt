@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</title>
+  <style>
+    :root {
+      /* Tone màu hồng trắng hiện đại, tinh tế */
+      --bg: #fff5f7;          /* Nền hồng phấn siêu nhạt */
+      --surface: #ffffff;     /* Thẻ màu trắng tinh */
+      --text: #3b1d2e;        /* Chữ nâu mận đậm dễ đọc, sang trọng */
+      --muted: #7a5468;       /* Chữ phụ hồng xám dịu */
+      --accent: #ec4899;      /* Điểm nhấn hồng tươi (Pink 500) */
+      --accent-dark: #db2777; /* Hồng đậm khi hover */
+      --accent-soft: #fce7f3; /* Nền badge hồng nhạt */
+      --border: #f3d1e0;      /* Đường viền hồng pastel */
+      --shadow: 0 10px 30px rgba(236, 72, 153, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 72px; }
+
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 18px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.04em; color: var(--accent-dark); }
+    .contact-top { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+
+    .hero { padding: 56px 0 36px; text-align: left; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent-dark);
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.2; margin-bottom: 16px; color: var(--text); }
+    .lead { color: var(--muted); max-width: 68ch; font-size: 1.06rem; margin-bottom: 28px; }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 12px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--accent); color: #ffffff;
+      box-shadow: 0 6px 18px rgba(236, 72, 153, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-ghost {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent-dark); }
+
+    section { margin-top: 48px; }
+    h2 { font-size: 1.45rem; margin-bottom: 18px; color: var(--text); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--accent-dark); }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { padding-left: 18px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+
+    .cta-box {
+      margin-top: 52px; padding: 30px; border-radius: 20px;
+      background: var(--surface); border: 2px solid var(--accent);
+      box-shadow: var(--shadow);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
+    }
+    .cta-box h3 { color: var(--accent-dark); font-size: 1.25rem; margin-bottom: 4px; }
+
+    footer {
+      margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">THANH NGUYỄN</div>
+      <div class="contact-top">
+        <span>Hotline: 0904345198</span>
+        <span>Zalo: 0934450089</span>
+        <span>thanhthanh223344a@gmail.com</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">Thái Bình – Hưng Yên &amp; Remote</div>
+        <h1>Hệ thống Marketing tinh gọn &amp; ứng dụng AI cho doanh nghiệp truyền thống</h1>
+        <p class="lead">
+          Không dừng ở việc đăng bài rời rạc. Tập trung vào SEO Web bền vững (1 bài/ngày, 5 bài chuẩn SEO/tháng),
+          tối ưu hình ảnh AI giữ nguyên bản sắc sản phẩm và báo cáo tiến độ minh bạch cho mảng Nội thất,
+          Homestay, Thời trang/Đồng phục và Làm đẹp.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://zalo.me/0934450089" target="_blank" rel="noopener">Nhắn Zalo nhận tư vấn</a>
+          <a class="btn btn-ghost" href="tel:0904345198">Gọi 0904345198</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Dự án &amp; kinh nghiệm nổi bật</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Nội thất Giang Ngọc</h3>
+            <p>Marketing truyền thông độc lập (phòng công nghệ), chuẩn hóa danh mục SKU, nội dung phân tầng và phối hợp bàn giao web/TikTok.</p>
+          </article>
+          <article class="card">
+            <h3>Yuna Homestay</h3>
+            <p>Vận hành truyền thông từ xa toàn thời gian, duy trì nhịp nội dung theo mùa vụ và đồng bộ trải nghiệm đặt phòng.</p>
+          </article>
+          <article class="card">
+            <h3>Dịch vụ &amp; ngành mở rộng</h3>
+            <p>Triển khai nội dung, định hướng hình ảnh và bài giới thiệu cho thời trang, may đồng phục và cơ sở làm đẹp.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Gói triển khai nhận khách</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Gói Khởi động Tinh gọn</h3>
+            <ul>
+              <li>Lịch nội dung tháng &amp; đăng đa kênh</li>
+              <li>Hình ảnh AI bám sát sản phẩm gốc</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Gói Tăng trưởng SEO + Kênh</h3>
+            <ul>
+              <li>5 bài chuẩn SEO/tháng, nhịp đăng đều</li>
+              <li>Tối ưu mã sản phẩm &amp; phủ từ khóa</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Gói Đồng hành Vận hành</h3>
+            <ul>
+              <li>Quản trị bảng theo dõi &amp; phối hợp IT</li>
+              <li>Báo cáo cuối ngày minh bạch</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <div class="cta-box">
+        <div>
+          <h3>Rà soát kênh miễn phí 15 phút</h3>
+          <p class="lead" style="margin:0;">Liên hệ trực tiếp để nhận đề xuất phù hợp quy mô doanh nghiệp của bạn.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:thanhthanh223344a@gmail.com">Gửi email trao đổi</a>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI
+    </footer>
+  </div>
+</body>
+</html>
