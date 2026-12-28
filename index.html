@@ -1,146 +1,933 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</title>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#f5f8f7;--card:#fff;--ink:#102a2c;--muted:#4d6466;--line:#d5e0de;--deep:#0d3b3f;--on:#f2f8f6;--sun:#f2b632;--link:#0b6b68}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:16px/1.7 "Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
-a{color:var(--link)}
-a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.w{max-width:1100px;margin:auto;padding:0 22px}
-header{background:var(--deep);color:var(--on)}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;padding-bottom:20px;border-bottom:1px solid #ffffff26}
-nav b{font-weight:800;font-size:18px}
-nav div{display:flex;flex-wrap:wrap;gap:22px}
-nav a{color:var(--on);text-decoration:none;font-size:14px}
-.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;padding-top:64px;padding-bottom:72px;align-items:end}
-h1{font-size:clamp(32px,4.6vw,54px);line-height:1.2;font-weight:800;text-wrap:balance}
-.hero p{margin:22px 0 30px;max-width:60ch;color:#cfe0dd}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--sun);color:var(--on)}
-.btn.main{background:var(--sun);color:#1b1604}
-.fields{list-style:none;border-top:3px solid var(--sun)}
-.fields li{padding:14px 0;border-bottom:1px solid #ffffff26;font-size:22px;font-weight:500}
-.info{background:var(--card);border-bottom:1px solid var(--line);font-size:14px}
-.info .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;padding-bottom:16px}
-.info a{font-weight:700;overflow-wrap:anywhere}
-section{padding-top:72px}
-h2{font-size:clamp(25px,3vw,34px);line-height:1.3;margin-bottom:30px}
-.job{display:grid;grid-template-columns:1fr 2fr;gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.job h3{font-size:21px;line-height:1.4}
-.job p{color:var(--muted);max-width:65ch}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.plan{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--deep);border-radius:10px;padding:26px}
-.plan:nth-child(2){border-top-color:var(--sun)}
-.plan h3{font-size:19px;line-height:1.4;margin-bottom:16px}
-.plan ul{list-style:none}
-.plan li{padding:12px 0;border-top:1px solid var(--line)}
-.cta{margin:72px auto;background:var(--deep);color:var(--on);border-radius:14px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
-.cta h2{margin:0 0 8px}
-footer{border-top:1px solid var(--line);padding:24px 22px;text-align:center;font-size:13px;color:var(--muted)}
-@media(max-width:800px){.hero,.job,.plans{grid-template-columns:1fr}.hero{padding-top:40px;padding-bottom:48px}section{padding-top:52px}.cta{margin:52px 16px;padding:28px 22px}}
-.units{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.units li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px 14px;font-weight:700}
-.sub{font-size:20px;line-height:1.5;font-weight:500;margin:18px 0 0;color:var(--sun)}
-.fields li{display:flex;align-items:center;gap:16px}
-.fields svg{width:46px;height:46px;flex:none;fill:none;stroke:var(--sun);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);list-style:none;counter-reset:s}
-.flow li{counter-increment:s;border-top:3px solid var(--line);padding:20px 14px 0 0;position:relative}
-.flow li::before{content:counter(s);position:absolute;top:-18px;width:34px;height:34px;border-radius:50%;background:var(--sun);color:#1b1604;font-weight:800;display:grid;place-items:center}
-.flow b,.flow span{display:block;margin-top:6px}.flow span{font-size:14px;color:var(--muted)}
-.ba{position:relative;max-width:720px}.ba svg{display:block;width:100%;border-radius:12px}
-.ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
-.sp{fill:#0b6b68;stroke:#0d3b3f;stroke-width:4;stroke-linejoin:round}
-.range{display:block;max-width:720px;margin-top:14px;font-weight:700}.range input{display:block;width:100%;accent-color:#f2b632}
-.note{font-size:13px;color:var(--muted);margin-top:6px}
-@media(max-width:800px){.flow{grid-template-columns:1fr;gap:30px}}
-.units a{display:block;margin:-5px -14px;padding:5px 14px;text-decoration:none}
-.units a:hover{text-decoration:underline}
-.points{margin:24px 0 30px;border-top:1px solid #ffffff33}
-.points div{display:grid;grid-template-columns:180px 1fr;gap:4px 20px;padding:12px 0;border-bottom:1px solid #ffffff33}
-.points dt{font-weight:700}.points dd{color:#cfe0dd}
-@media(max-width:560px){.points div{grid-template-columns:1fr}}
-.plans{grid-template-columns:repeat(4,1fr)}
-@media(max-width:1000px){.plans{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.plans{grid-template-columns:1fr}}
-.plans{grid-template-columns:repeat(2,1fr);align-items:start}
-.plan:nth-child(n){border-top-color:var(--deep)}.plan.top{border:2px solid var(--sun);border-top-width:6px}
-.tag{display:inline-block;background:var(--sun);color:#1b1604;font-weight:700;font-size:13px;border-radius:5px;padding:2px 10px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700;color:var(--link);margin:16px 0 8px}
-.out{margin-top:16px;padding-top:14px;border-top:2px solid var(--line)}
-@media(max-width:800px){.plans{grid-template-columns:1fr}}
-.hook{font-weight:700;font-size:18px;line-height:1.5;color:var(--link);margin:-6px 0 14px}
-.terms{font-size:13px;color:var(--muted);margin-top:18px}
-.pledge{border:2px solid var(--sun);border-radius:10px;padding:20px 22px;margin-bottom:28px}
-.pledge h2{font-size:21px;margin-bottom:8px;color:var(--sun)}
-.pledge ul{list-style:none}.pledge li{padding:8px 0;border-top:1px solid #ffffff26}
-:root{color-scheme:light;--bg:#fbfcff;--card:#fff;--ink:#22254a;--muted:#555a7d;--line:#dfe3f5;--deep:#5b4bc4;--on:#22254a;--sun:#ffc94d;--link:#4b3db5}
-header{background:linear-gradient(165deg,#d4ecff 0%,#e9e2ff 55%,#fff1d6 100%);color:var(--ink)}
-.hero p,.points dd{color:#3d4168}
-nav,.points,.points div,.fields li,.pledge li{border-color:#5b4bc433}
-.hero .sub{color:#4b3db5;font-size:24px;font-weight:700}
-.fields{border-top-color:#5b4bc4}.fields svg{stroke:#5b4bc4}
-.pledge{background:#fff}.pledge h2{color:#4b3db5}
-.btn{border-color:#5b4bc4}
-.cta{color:#fff;background:#5b4bc4}.cta .btn{color:#fff;border-color:var(--sun)}.cta .btn.main{color:#1b1604}
-.sp{fill:#6f8fe0;stroke:#3b3a86}
-</style>
-</head>
-<body>
-<header>
-<nav class="w"><b>THANH NGUYỄN</b><div><a href="#du-an">Dự án</a><a href="#goi">Gói triển khai</a><a href="#lien-he">Liên hệ</a></div></nav>
-<div class="w hero">
-<div>
-<h1>Hệ thống Marketing tinh gọn &amp; ứng dụng AI cho doanh nghiệp truyền thống</h1><p class="sub">Bạn kể ước mơ, tôi cùng bạn biến nó thành hiện thực.</p>
-<dl class="points">
-<div><dt>SEO Web bền vững</dt><dd>1 bài/ngày, 5 bài chuẩn SEO/tháng</dd></div>
-<div><dt>Hình ảnh AI</dt><dd>Giữ nguyên bản sắc sản phẩm</dd></div>
-<div><dt>Báo cáo tiến độ</dt><dd>Rõ ràng, làm đến đâu báo đến đó</dd></div>
-</dl>
-<div class="pledge"><h2>Cam kết của tôi</h2><ul>
-<li><b>Quảng cáo:</b> chốt mục tiêu chuyển đổi bằng văn bản sau chạy thử, chưa đạt thì tối ưu tiếp không tính thêm phí dịch vụ.</li>
-<li><b>Kèm 1–1:</b> kèm đến khi bạn tự chạy được một chiến dịch thật.</li>
-<li><b>Tiến độ:</b> làm đến đâu báo đến đó, theo lịch báo cáo của từng gói.</li>
-</ul></div>
-<div class="btns"><a class="btn main" href="https://zalo.me/0934450089">Nhắn Zalo nhận tư vấn</a><a class="btn" href="tel:0904345198">Gọi 0904345198</a></div>
-</div>
-<ul class="fields" aria-label="Lĩnh vực"><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30v-9a4 4 0 0 1 8 0v4h16v-4a4 4 0 0 1 8 0v9H8zM13 21v-8h22v8M12 30v6M36 30v6"/></svg>Nội thất</li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 23 24 8l18 15M11 20v20h26V20M20 40V28h8v12"/></svg>Homestay</li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 8 6 15l5 9 4-2v18h18V22l4 2 5-9-11-7c-2 6-12 6-14 0z"/></svg>Thời trang/Đồng phục</li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40C10 36 8 24 9 17c9 1 15 9 15 23zm0 0c14-4 16-16 15-23-9 1-15 9-15 23zm0-8c-7-9-6-17 0-25 6 8 7 16 0 25z"/></svg>Làm đẹp</li></ul>
-</div>
-</header>
-<div class="info"><div class="w">
-<span>Hotline: <a href="tel:0904345198">0904345198</a></span>
-<span>Zalo: <a href="https://zalo.me/0934450089">0934450089</a></span>
-<a href="mailto:thanhthanh223344a@gmail.com">thanhthanh223344a@gmail.com</a>
-<span>Thái Bình – Hưng Yên &amp; Remote</span>
-</div></div>
-<main>
-<section class="w"><h2>Cách tôi làm việc</h2><ol class="flow"><li><b>Danh mục SKU</b><span>Chuẩn hóa mã sản phẩm</span></li><li><b>Nội dung phân tầng</b><span>Theo lịch tháng và mùa vụ</span></li><li><b>Hình ảnh AI</b><span>Giữ nguyên bản sắc sản phẩm</span></li><li><b>SEO Web &amp; đa kênh</b><span>Phủ từ khóa, web/TikTok</span></li><li><b>Báo cáo cuối ngày</b><span>Theo dõi minh bạch</span></li></ol></section>
-<section class="w"><h2>AI đổi bối cảnh, sản phẩm giữ nguyên</h2>
-<div class="ba"><svg viewBox="0 0 320 220" role="img" aria-label="Chiếc ghế trên nền trống"><rect width="320" height="220" fill="#dfe3e2"/><g class="sp"><path d="M95 150V95q0-20 20-20h90q20 0 20 20v55M75 120q20-8 25 15v20h120v-20q5-23 25-15v60H75zM95 180v22M225 180v22"/></g></svg>
-<svg class="after" viewBox="0 0 320 220" role="img" aria-label="Cùng chiếc ghế trong phòng khách"><rect width="320" height="220" fill="#f6e3b8"/><path d="M0 190h320v30H0z" fill="#b9875a"/><path d="M20 20h60v75H20zM50 20v75M20 57h60" fill="#cfe8ef" stroke="#fff" stroke-width="4"/><path d="M278 190V110M278 140q-30-5-28-35 28 3 28 35q2-45 30-50 3 40-30 50" fill="#4f8a5b" stroke="#2f6b43" stroke-width="3"/><g class="sp"><path d="M95 150V95q0-20 20-20h90q20 0 20 20v55M75 120q20-8 25 15v20h120v-20q5-23 25-15v60H75zM95 180v22M225 180v22"/></g></svg></div>
-<label class="range">Kéo để so sánh<input type="range" min="0" max="100" value="50" oninput="this.closest('section').querySelector('.after').style.clipPath='inset(0 0 0 '+this.value+'%)'"></label>
-<p class="note">Hình vẽ minh họa nguyên tắc làm ảnh, không phải ảnh dự án thực tế.</p></section>
-<section class="w" id="du-an">
-<h2>Dự án &amp; kinh nghiệm nổi bật</h2>
-<article class="job"><h3>Nội thất</h3><div><ul class="units"><li><a href="https://www.facebook.com/noithattaithaibinh" target="_blank" rel="noopener">Giang Ngọc ↗</a></li><li><a href="https://www.facebook.com/profile.php?id=61577343657059" target="_blank" rel="noopener">Vietdesign Group ↗</a></li><li><a href="https://www.facebook.com/profile.php?id=61579388065679" target="_blank" rel="noopener">Trọ Mới ↗</a></li></ul><p><b>Vai trò tại các đơn vị:</b> Marketing và vận hành phát triển.</p><p>Công việc tiêu biểu: marketing truyền thông độc lập (phòng công nghệ), chuẩn hóa danh mục SKU, xây dựng nội dung phân tầng và phối hợp bàn giao web/TikTok.</p></div></article>
-<article class="job"><h3>Homestay</h3><div><ul class="units"><li><a href="https://www.facebook.com/Yunahomestayhanoi/" target="_blank" rel="noopener">Yuna Homestay ↗</a></li><li><a href="https://www.facebook.com/profile.php?id=61555783650379" target="_blank" rel="noopener">Choco House ↗</a></li><li><a href="https://www.facebook.com/profile.php?id=61582518546459" target="_blank" rel="noopener">Cánh Cụt Homestay ↗</a></li><li><a href="https://www.facebook.com/katkahomestay.haiphong" target="_blank" rel="noopener">KatKa House – Homestay Hải Phòng ↗</a></li><li><a href="https://www.facebook.com/ninshomehalong" target="_blank" rel="noopener">Nin’s Home – Hạ Long ↗</a></li></ul><p><b>Vai trò tại các đơn vị:</b> Marketing và vận hành phát triển.</p><p>Công việc tiêu biểu: vận hành truyền thông từ xa toàn thời gian, duy trì nhịp nội dung theo mùa vụ và đồng bộ trải nghiệm đặt phòng.</p></div></article>
-<article class="job"><h3>Dịch vụ &amp; ngành mở rộng</h3><p>Triển khai nội dung, định hướng hình ảnh và bài giới thiệu cho thời trang, may đồng phục và cơ sở làm đẹp.</p></article>
-</section>
-<section class="w" id="goi">
-<h2>Gói triển khai nhận khách</h2>
-<div class="plans"><article class="plan"><h3>Gói Chăm sóc Fanpage</h3><p class="hook">Nội dung bắt trend, hướng tới video và bài viết viral.</p><p><b>Phù hợp với:</b> Chủ shop, cơ sở kinh doanh nhỏ, dịch vụ địa phương muốn duy trì hình ảnh chỉn chu và chuyên nghiệp trên Facebook nhưng không có thời gian tự đăng bài.</p><details><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Tối ưu nền tảng trang:</b> Chuẩn hóa ảnh đại diện, ảnh bìa, phần giới thiệu (Bio), thông tin liên hệ, bản đồ và cài đặt nút kêu gọi hành động (Gọi ngay / Nhắn tin) để tăng độ tin cậy khi khách ghé thăm.</li><li><b>Xây dựng lịch nội dung &amp; đăng bài đều đặn:</b> Lên kế hoạch nội dung theo tuần/tháng (bài bán hàng, bài chia sẻ giá trị, bài tạo tương tác), đảm bảo nhịp xuất bản ổn định và đúng khung giờ vàng.</li><li><b>Thiết kế hình ảnh &amp; ứng dụng AI:</b> Thiết kế ảnh bài đăng đồng bộ màu sắc thương hiệu; ứng dụng AI tạo bối cảnh/ánh sáng đẹp mắt nhưng vẫn giữ nguyên dáng và chi tiết sản phẩm gốc.</li><li><b>Theo dõi &amp; báo cáo định kỳ:</b> Thống kê lượt tiếp cận, tương tác, tin nhắn và đề xuất điều chỉnh hướng nội dung cho tháng tiếp theo.</li></ul></details><p class="out"><b>Đầu ra cam kết:</b> Fanpage gọn gàng, uy tín, giữ nhịp hiển thị đều đặn trước mắt khách hàng.</p></article><article class="plan"><h3>Gói Khởi động Tinh gọn</h3><p class="hook">Làm một lần, phủ nhiều kênh.</p><p><b>Phù hợp với:</b> Homestay, tiệm làm đẹp, shop thời trang hoặc thương hiệu mới bắt đầu muốn phủ diện mạo đồng bộ trên nhiều nền tảng với chi phí tối ưu.</p><details><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Lên kế hoạch nội dung tháng đa kênh:</b> Xây dựng trục thông điệp thống nhất và phân phối nội dung linh hoạt trên Facebook, TikTok, Instagram theo chiến lược "làm 1 lần – dùng đa nền tảng".</li><li><b>Sản xuất hình ảnh AI bám sát sản phẩm gốc:</b> Tối ưu câu lệnh (prompt) để tạo bộ ảnh sản phẩm/không gian nhất quán về nhận diện thương hiệu, giúp tiết kiệm chi phí thuê studio chụp lại nhiều lần.</li><li><b>Tối ưu câu chữ &amp; lời kêu gọi hành động (CTA):</b> Viết nội dung đúng tệp khách hàng mục tiêu, dễ đọc trên điện thoại và dẫn dắt khách hàng tự nhiên về Zalo/Hotline/Inbox.</li><li><b>Bàn giao lịch đăng trực quan:</b> Quản lý toàn bộ nội dung trên Google Sheets để khách hàng dễ dàng xem trước, duyệt bài và theo dõi tiến độ.</li></ul></details><p class="out"><b>Đầu ra cam kết:</b> Hệ thống kênh đồng bộ, chuyên nghiệp, tiết kiệm thời gian tự xoay xở của chủ doanh nghiệp.</p></article><article class="plan top"><span class="tag">Gói được khuyên dùng</span><h3>Gói Tăng trưởng SEO + Kênh</h3><p class="hook">Chinh phục top Google bằng từ khóa đúng khách cần.</p><p><b>Phù hợp với:</b> Doanh nghiệp nội thất, xưởng sản xuất/đồng phục hoặc đơn vị có nhiều mã sản phẩm muốn vừa có khách ngắn hạn trên mạng xã hội, vừa hút khách tìm kiếm bền vững trên Google.</p><details open><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Triển khai 5 bài chuẩn SEO chuyên sâu/tháng:</b> Nghiên cứu từ khóa thực tế khách hàng hay tìm kiếm, xây dựng cấu trúc bài chuẩn SEO (tiêu đề, thẻ H2/H3, nội dung hữu ích, tối ưu hình ảnh) để phủ từ khóa bền vững trên Website.</li><li><b>Duy trì nhịp đăng đều trên kênh:</b> Kết hợp chuỗi bài ngắn/đa kênh đều đặn để kéo lưu lượng và tăng độ nhận diện song song với Website.</li><li><b>Tối ưu mã sản phẩm (SKU) &amp; danh mục:</b> Rà soát, chuẩn hóa tên gọi, mô tả và loại bỏ dữ liệu trùng lặp giúp danh mục sản phẩm trên web rõ ràng, dễ tra cứu và tăng tỉ lệ chốt đơn.</li><li><b>Phân tầng thông điệp theo tệp khách:</b> Tách rõ cách viết cho từng nhóm (ví dụ: khách B2B/cơ quan/trường học khác với khách mua lẻ/đại lý sỉ).</li></ul></details><p class="out"><b>Đầu ra cam kết:</b> Nền tảng tìm kiếm dài hạn trên Google kết hợp độ phủ ổn định trên mạng xã hội, hạn chế phụ thuộc hoàn toàn vào tiền chạy quảng cáo.</p></article><article class="plan"><h3>Gói Đồng hành Vận hành</h3><p class="hook">Có một phòng Marketing mà không cần tự quản.</p><p><b>Phù hợp với:</b> Doanh nghiệp truyền thống đã có sẵn Website/Fanpage/TikTok nhưng thiếu người quản lý kỷ luật, cần chuẩn hóa quy trình làm việc như một phòng Marketing thu nhỏ.</p><details><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Quản trị bảng theo dõi tổng thể:</b> Thiết lập và cập nhật liên tục Google Sheets quản lý lịch đăng, danh mục mã sản phẩm, trạng thái công việc và tiến độ hoàn thành theo từng ngày.</li><li><b>Phối hợp kỹ thuật &amp; bàn giao:</b> Làm đầu mối phối hợp cùng đội ngũ IT/kỹ thuật để xử lý lỗi hiển thị, cập nhật sản phẩm lên web, đồng bộ và bàn giao kênh gọn gàng.</li><li><b>Kiểm duyệt chất lượng &amp; quy chuẩn thương hiệu:</b> Đảm bảo bài viết, hình ảnh và thông số kỹ thuật luôn chính xác, không sai lệch hoặc trùng lặp thông tin.</li><li><b>Báo cáo cuối ngày minh bạch:</b> Gửi báo cáo ngắn gọn cuối mỗi ngày (đầu việc đã xong, link kết quả thực tế, kế hoạch ngày tiếp theo) giúp chủ doanh nghiệp nắm 100% tiến độ mà không cần nhắc việc.</li></ul></details><p class="out"><b>Đầu ra cam kết:</b> Quy trình vận hành trơn tru, minh bạch số liệu, giảm tải áp lực quản lý nhân sự cho chủ doanh nghiệp.</p></article><article class="plan"><h3>Gói Quảng cáo Chuyển đổi</h3><p class="hook">Mỗi đồng quảng cáo đều phải đo được.</p><p><b>Phù hợp với:</b> Cơ sở cần thêm khách nhắn tin, gọi điện hoặc đặt phòng.</p><details><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Chuẩn bị:</b> Xác định tệp khách, ngân sách và cách đo tin nhắn, cuộc gọi, đơn hàng</li><li><b>Chạy thử:</b> Thử nhiều mẫu nội dung, hình ảnh, tệp khách để tìm mẫu hiệu quả</li><li><b>Tối ưu:</b> Tắt mẫu kém, tăng ngân sách cho mẫu tốt</li><li><b>Báo cáo:</b> Chi phí, số khách liên hệ và chi phí trên mỗi khách</li></ul></details><p class="out"><b>Cam kết có điều kiện:</b> Sau giai đoạn chạy thử, hai bên chốt mục tiêu chuyển đổi bằng văn bản. Chưa đạt, tôi tối ưu tiếp không tính thêm phí dịch vụ.</p></article><article class="plan"><h3>Gói Kèm 1–1 Chạy Quảng cáo</h3><p class="hook">Học trên chính sản phẩm của bạn, kèm đến khi tự chạy được.</p><p><b>Phù hợp với:</b> Chủ shop, chủ cơ sở hoặc nhân viên muốn tự làm quảng cáo.</p><details><summary>Hạng mục triển khai chi tiết</summary><ul><li><b>Nền tảng:</b> Thiết lập tài khoản, chọn mục tiêu, tệp khách và ngân sách</li><li><b>Nội dung:</b> Viết bài và chọn hình ảnh cho quảng cáo</li><li><b>Thực chiến:</b> Cùng chạy chiến dịch thật, đọc số liệu và tối ưu</li><li><b>Đồng hành:</b> Sửa lỗi 1–1 trong quá trình chạy</li></ul></details><p class="out"><b>Cam kết:</b> Kèm đến khi bạn tự lên, đọc số và tối ưu được một chiến dịch thật.</p></article></div>
-<p class="terms">Mục tiêu top từ khóa, lượt xem hay chuyển đổi được thống nhất riêng theo ngành, ngân sách và thời gian. Thứ hạng và độ lan truyền còn phụ thuộc vào thuật toán của nền tảng. Phí quảng cáo trả cho nền tảng không nằm trong phí dịch vụ.</p>
-</section>
-<div class="w"><div class="cta" id="lien-he">
-<div><h2>Rà soát kênh miễn phí 15 phút</h2><p>Liên hệ trực tiếp để nhận đề xuất phù hợp quy mô doanh nghiệp của bạn.</p></div>
-<div class="btns"><a class="btn main" href="mailto:thanhthanh223344a@gmail.com">Gửi email trao đổi</a><a class="btn" href="https://zalo.me/0934450089">Nhắn Zalo</a></div>
-</div></div>
-</main>
-<footer>© 2026 Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f8f7;
+        --card: #fff;
+        --ink: #102a2c;
+        --muted: #4d6466;
+        --line: #d5e0de;
+        --deep: #0d3b3f;
+        --on: #f2f8f6;
+        --sun: #f2b632;
+        --link: #0b6b68;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font:
+          16px/1.7 "Be Vietnam Pro",
+          system-ui,
+          sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      a {
+        color: var(--link);
+      }
+      a:focus-visible {
+        outline: 3px solid var(--sun);
+        outline-offset: 3px;
+      }
+      .w {
+        max-width: 1100px;
+        margin: auto;
+        padding: 0 22px;
+      }
+      header {
+        background: var(--deep);
+        color: var(--on);
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #ffffff26;
+      }
+      nav b {
+        font-weight: 800;
+        font-size: 18px;
+      }
+      nav div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 22px;
+      }
+      nav a {
+        color: var(--on);
+        text-decoration: none;
+        font-size: 14px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr;
+        gap: 48px;
+        padding-top: 64px;
+        padding-bottom: 72px;
+        align-items: end;
+      }
+      h1 {
+        font-size: clamp(32px, 4.6vw, 54px);
+        line-height: 1.2;
+        font-weight: 800;
+        text-wrap: balance;
+      }
+      .hero p {
+        margin: 22px 0 30px;
+        max-width: 60ch;
+        color: #cfe0dd;
+      }
+      .btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 13px 22px;
+        border-radius: 8px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 2px solid var(--sun);
+        color: var(--on);
+      }
+      .btn.main {
+        background: var(--sun);
+        color: #1b1604;
+      }
+      .fields {
+        list-style: none;
+        border-top: 3px solid var(--sun);
+      }
+      .fields li {
+        padding: 14px 0;
+        border-bottom: 1px solid #ffffff26;
+        font-size: 22px;
+        font-weight: 500;
+      }
+      .info {
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+        font-size: 14px;
+      }
+      .info .w {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px 24px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+      .info a {
+        font-weight: 700;
+        overflow-wrap: anywhere;
+      }
+      section {
+        padding-top: 72px;
+      }
+      h2 {
+        font-size: clamp(25px, 3vw, 34px);
+        line-height: 1.3;
+        margin-bottom: 30px;
+      }
+      .job {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 12px 40px;
+        padding: 28px 0;
+        border-top: 1px solid var(--line);
+      }
+      .job h3 {
+        font-size: 21px;
+        line-height: 1.4;
+      }
+      .job p {
+        color: var(--muted);
+        max-width: 65ch;
+      }
+      .plans {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .plan {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-top: 5px solid var(--deep);
+        border-radius: 10px;
+        padding: 26px;
+      }
+      .plan:nth-child(2) {
+        border-top-color: var(--sun);
+      }
+      .plan h3 {
+        font-size: 19px;
+        line-height: 1.4;
+        margin-bottom: 16px;
+      }
+      .plan ul {
+        list-style: none;
+      }
+      .plan li {
+        padding: 12px 0;
+        border-top: 1px solid var(--line);
+      }
+      .cta {
+        margin: 72px auto;
+        background: var(--deep);
+        color: var(--on);
+        border-radius: 14px;
+        padding: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .cta h2 {
+        margin: 0 0 8px;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 24px 22px;
+        text-align: center;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      @media (max-width: 800px) {
+        .hero,
+        .job,
+        .plans {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding-top: 40px;
+          padding-bottom: 48px;
+        }
+        section {
+          padding-top: 52px;
+        }
+        .cta {
+          margin: 52px 16px;
+          padding: 28px 22px;
+        }
+      }
+      .units {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .units li {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 5px 14px;
+        font-weight: 700;
+      }
+      .sub {
+        font-size: 20px;
+        line-height: 1.5;
+        font-weight: 500;
+        margin: 18px 0 0;
+        color: var(--sun);
+      }
+      .fields li {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .fields svg {
+        width: 46px;
+        height: 46px;
+        flex: none;
+        fill: none;
+        stroke: var(--sun);
+        stroke-width: 2;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .flow {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        list-style: none;
+        counter-reset: s;
+      }
+      .flow li {
+        counter-increment: s;
+        border-top: 3px solid var(--line);
+        padding: 20px 14px 0 0;
+        position: relative;
+      }
+      .flow li::before {
+        content: counter(s);
+        position: absolute;
+        top: -18px;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: var(--sun);
+        color: #1b1604;
+        font-weight: 800;
+        display: grid;
+        place-items: center;
+      }
+      .flow b,
+      .flow span {
+        display: block;
+        margin-top: 6px;
+      }
+      .flow span {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .ba {
+        position: relative;
+        max-width: 720px;
+      }
+      .ba svg {
+        display: block;
+        width: 100%;
+        border-radius: 12px;
+      }
+      .ba .after {
+        position: absolute;
+        inset: 0;
+        clip-path: inset(0 0 0 50%);
+      }
+      .sp {
+        fill: #0b6b68;
+        stroke: #0d3b3f;
+        stroke-width: 4;
+        stroke-linejoin: round;
+      }
+      .range {
+        display: block;
+        max-width: 720px;
+        margin-top: 14px;
+        font-weight: 700;
+      }
+      .range input {
+        display: block;
+        width: 100%;
+        accent-color: #f2b632;
+      }
+      .note {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 6px;
+      }
+      @media (max-width: 800px) {
+        .flow {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+      }
+      .units a {
+        display: block;
+        margin: -5px -14px;
+        padding: 5px 14px;
+        text-decoration: none;
+      }
+      .units a:hover {
+        text-decoration: underline;
+      }
+      .points {
+        margin: 24px 0 30px;
+        border-top: 1px solid #ffffff33;
+      }
+      .points div {
+        display: grid;
+        grid-template-columns: 180px 1fr;
+        gap: 4px 20px;
+        padding: 12px 0;
+        border-bottom: 1px solid #ffffff33;
+      }
+      .points dt {
+        font-weight: 700;
+      }
+      .points dd {
+        color: #cfe0dd;
+      }
+      @media (max-width: 560px) {
+        .points div {
+          grid-template-columns: 1fr;
+        }
+      }
+      .plans {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      @media (max-width: 1000px) {
+        .plans {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 620px) {
+        .plans {
+          grid-template-columns: 1fr;
+        }
+      }
+      .plans {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+      }
+      .plan:nth-child(n) {
+        border-top-color: var(--deep);
+      }
+      .plan.top {
+        border: 2px solid var(--sun);
+        border-top-width: 6px;
+      }
+      .tag {
+        display: inline-block;
+        background: var(--sun);
+        color: #1b1604;
+        font-weight: 700;
+        font-size: 13px;
+        border-radius: 5px;
+        padding: 2px 10px;
+        margin-bottom: 10px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--link);
+        margin: 16px 0 8px;
+      }
+      .out {
+        margin-top: 16px;
+        padding-top: 14px;
+        border-top: 2px solid var(--line);
+      }
+      @media (max-width: 800px) {
+        .plans {
+          grid-template-columns: 1fr;
+        }
+      }
+      .hook {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 1.5;
+        color: var(--link);
+        margin: -6px 0 14px;
+      }
+      .terms {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 18px;
+      }
+      .pledge {
+        border: 2px solid var(--sun);
+        border-radius: 10px;
+        padding: 20px 22px;
+        margin-bottom: 28px;
+      }
+      .pledge h2 {
+        font-size: 21px;
+        margin-bottom: 8px;
+        color: var(--sun);
+      }
+      .pledge ul {
+        list-style: none;
+      }
+      .pledge li {
+        padding: 8px 0;
+        border-top: 1px solid #ffffff26;
+      }
+      :root {
+        color-scheme: light;
+        --bg: #fbfcff;
+        --card: #fff;
+        --ink: #22254a;
+        --muted: #555a7d;
+        --line: #dfe3f5;
+        --deep: #5b4bc4;
+        --on: #22254a;
+        --sun: #ffc94d;
+        --link: #4b3db5;
+      }
+      header {
+        background: linear-gradient(165deg, #d4ecff 0%, #e9e2ff 55%, #fff1d6 100%);
+        color: var(--ink);
+      }
+      .hero p,
+      .points dd {
+        color: #3d4168;
+      }
+      nav,
+      .points,
+      .points div,
+      .fields li,
+      .pledge li {
+        border-color: #5b4bc433;
+      }
+      .hero .sub {
+        color: #4b3db5;
+        font-size: 24px;
+        font-weight: 700;
+      }
+      .fields {
+        border-top-color: #5b4bc4;
+      }
+      .fields svg {
+        stroke: #5b4bc4;
+      }
+      .pledge {
+        background: #fff;
+      }
+      .pledge h2 {
+        color: #4b3db5;
+      }
+      .btn {
+        border-color: #5b4bc4;
+      }
+      .cta {
+        color: #fff;
+        background: #5b4bc4;
+      }
+      .cta .btn {
+        color: #fff;
+        border-color: var(--sun);
+      }
+      .cta .btn.main {
+        color: #1b1604;
+      }
+      .sp {
+        fill: #6f8fe0;
+        stroke: #3b3a86;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="w">
+        <b>THANH NGUYỄN</b>
+        <div><a href="#du-an">Dự án</a><a href="#goi">Gói triển khai</a><a href="#lien-he">Liên hệ</a></div>
+      </nav>
+      <div class="w hero">
+        <div>
+          <h1>Hệ thống Marketing tinh gọn &amp; ứng dụng AI cho doanh nghiệp truyền thống</h1>
+          <p class="sub">Bạn kể ước mơ, tôi cùng bạn biến nó thành hiện thực.</p>
+          <dl class="points">
+            <div>
+              <dt>SEO Web bền vững</dt>
+              <dd>1 bài/ngày, 5 bài chuẩn SEO/tháng</dd>
+            </div>
+            <div>
+              <dt>Hình ảnh AI</dt>
+              <dd>Giữ nguyên bản sắc sản phẩm</dd>
+            </div>
+            <div>
+              <dt>Báo cáo tiến độ</dt>
+              <dd>Rõ ràng, làm đến đâu báo đến đó</dd>
+            </div>
+          </dl>
+          <div class="pledge">
+            <h2>Cam kết của tôi</h2>
+            <ul>
+              <li>
+                <b>Quảng cáo:</b> chốt mục tiêu chuyển đổi bằng văn bản sau chạy thử, chưa đạt thì tối ưu tiếp
+                không tính thêm phí dịch vụ.
+              </li>
+              <li><b>Kèm 1–1:</b> kèm đến khi bạn tự chạy được một chiến dịch thật.</li>
+              <li><b>Tiến độ:</b> làm đến đâu báo đến đó, theo lịch báo cáo của từng gói.</li>
+            </ul>
+          </div>
+          <div class="btns">
+            <a class="btn main" href="https://zalo.me/0934450089">Nhắn Zalo nhận tư vấn</a
+            ><a class="btn" href="tel:0904345198">Gọi 0904345198</a>
+          </div>
+        </div>
+        <ul class="fields" aria-label="Lĩnh vực">
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M8 30v-9a4 4 0 0 1 8 0v4h16v-4a4 4 0 0 1 8 0v9H8zM13 21v-8h22v8M12 30v6M36 30v6"
+              /></svg
+            >Nội thất
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M6 23 24 8l18 15M11 20v20h26V20M20 40V28h8v12" /></svg
+            >Homestay
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M17 8 6 15l5 9 4-2v18h18V22l4 2 5-9-11-7c-2 6-12 6-14 0z" /></svg
+            >Thời trang/Đồng phục
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M24 40C10 36 8 24 9 17c9 1 15 9 15 23zm0 0c14-4 16-16 15-23-9 1-15 9-15 23zm0-8c-7-9-6-17 0-25 6 8 7 16 0 25z"
+              /></svg
+            >Làm đẹp
+          </li>
+        </ul>
+      </div>
+    </header>
+    <div class="info">
+      <div class="w">
+        <span>Hotline: <a href="tel:0904345198">0904345198</a></span>
+        <span>Zalo: <a href="https://zalo.me/0934450089">0934450089</a></span>
+        <a href="mailto:thanhthanh223344a@gmail.com">thanhthanh223344a@gmail.com</a>
+        <span>Thái Bình – Hưng Yên &amp; Remote</span>
+      </div>
+    </div>
+    <main>
+      <section class="w">
+        <h2>Cách tôi làm việc</h2>
+        <ol class="flow">
+          <li><b>Danh mục SKU</b><span>Chuẩn hóa mã sản phẩm</span></li>
+          <li><b>Nội dung phân tầng</b><span>Theo lịch tháng và mùa vụ</span></li>
+          <li><b>Hình ảnh AI</b><span>Giữ nguyên bản sắc sản phẩm</span></li>
+          <li><b>SEO Web &amp; đa kênh</b><span>Phủ từ khóa, web/TikTok</span></li>
+          <li><b>Báo cáo cuối ngày</b><span>Theo dõi minh bạch</span></li>
+        </ol>
+      </section>
+      <section class="w">
+        <h2>AI đổi bối cảnh, sản phẩm giữ nguyên</h2>
+        <div class="ba">
+          <svg viewBox="0 0 320 220" role="img" aria-label="Chiếc ghế trên nền trống">
+            <rect width="320" height="220" fill="#dfe3e2" />
+            <g class="sp">
+              <path
+                d="M95 150V95q0-20 20-20h90q20 0 20 20v55M75 120q20-8 25 15v20h120v-20q5-23 25-15v60H75zM95 180v22M225 180v22"
+              />
+            </g>
+          </svg>
+          <svg class="after" viewBox="0 0 320 220" role="img" aria-label="Cùng chiếc ghế trong phòng khách">
+            <rect width="320" height="220" fill="#f6e3b8" />
+            <path d="M0 190h320v30H0z" fill="#b9875a" />
+            <path d="M20 20h60v75H20zM50 20v75M20 57h60" fill="#cfe8ef" stroke="#fff" stroke-width="4" />
+            <path
+              d="M278 190V110M278 140q-30-5-28-35 28 3 28 35q2-45 30-50 3 40-30 50"
+              fill="#4f8a5b"
+              stroke="#2f6b43"
+              stroke-width="3"
+            />
+            <g class="sp">
+              <path
+                d="M95 150V95q0-20 20-20h90q20 0 20 20v55M75 120q20-8 25 15v20h120v-20q5-23 25-15v60H75zM95 180v22M225 180v22"
+              />
+            </g>
+          </svg>
+        </div>
+        <label class="range"
+          >Kéo để so sánh<input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            oninput="this.closest('section').querySelector('.after').style.clipPath='inset(0 0 0 '+this.value+'%)'"
+        /></label>
+        <p class="note">Hình vẽ minh họa nguyên tắc làm ảnh, không phải ảnh dự án thực tế.</p>
+      </section>
+      <section class="w" id="du-an">
+        <h2>Dự án &amp; kinh nghiệm nổi bật</h2>
+        <article class="job">
+          <h3>Nội thất</h3>
+          <div>
+            <ul class="units">
+              <li>
+                <a href="https://www.facebook.com/noithattaithaibinh" target="_blank" rel="noopener"
+                  >Giang Ngọc ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61577343657059"
+                  target="_blank"
+                  rel="noopener"
+                  >Vietdesign Group ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61579388065679"
+                  target="_blank"
+                  rel="noopener"
+                  >Trọ Mới ↗</a
+                >
+              </li>
+            </ul>
+            <p><b>Vai trò tại các đơn vị:</b> Marketing và vận hành phát triển.</p>
+            <p>
+              Công việc tiêu biểu: marketing truyền thông độc lập (phòng công nghệ), chuẩn hóa danh mục SKU,
+              xây dựng nội dung phân tầng và phối hợp bàn giao web/TikTok.
+            </p>
+          </div>
+        </article>
+        <article class="job">
+          <h3>Homestay</h3>
+          <div>
+            <ul class="units">
+              <li>
+                <a href="https://www.facebook.com/Yunahomestayhanoi/" target="_blank" rel="noopener"
+                  >Yuna Homestay ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61555783650379"
+                  target="_blank"
+                  rel="noopener"
+                  >Choco House ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61582518546459"
+                  target="_blank"
+                  rel="noopener"
+                  >Cánh Cụt Homestay ↗</a
+                >
+              </li>
+              <li>
+                <a href="https://www.facebook.com/katkahomestay.haiphong" target="_blank" rel="noopener"
+                  >KatKa House – Homestay Hải Phòng ↗</a
+                >
+              </li>
+              <li>
+                <a href="https://www.facebook.com/ninshomehalong" target="_blank" rel="noopener"
+                  >Nin’s Home – Hạ Long ↗</a
+                >
+              </li>
+            </ul>
+            <p><b>Vai trò tại các đơn vị:</b> Marketing và vận hành phát triển.</p>
+            <p>
+              Công việc tiêu biểu: vận hành truyền thông từ xa toàn thời gian, duy trì nhịp nội dung theo mùa
+              vụ và đồng bộ trải nghiệm đặt phòng.
+            </p>
+          </div>
+        </article>
+        <article class="job">
+          <h3>Dịch vụ &amp; ngành mở rộng</h3>
+          <p>
+            Triển khai nội dung, định hướng hình ảnh và bài giới thiệu cho thời trang, may đồng phục và cơ sở
+            làm đẹp.
+          </p>
+        </article>
+      </section>
+      <section class="w" id="goi">
+        <h2>Gói triển khai nhận khách</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Gói Chăm sóc Fanpage</h3>
+            <p class="hook">Nội dung bắt trend, hướng tới video và bài viết viral.</p>
+            <p>
+              <b>Phù hợp với:</b> Chủ shop, cơ sở kinh doanh nhỏ, dịch vụ địa phương muốn duy trì hình ảnh
+              chỉn chu và chuyên nghiệp trên Facebook nhưng không có thời gian tự đăng bài.
+            </p>
+            <details>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li>
+                  <b>Tối ưu nền tảng trang:</b> Chuẩn hóa ảnh đại diện, ảnh bìa, phần giới thiệu (Bio), thông
+                  tin liên hệ, bản đồ và cài đặt nút kêu gọi hành động (Gọi ngay / Nhắn tin) để tăng độ tin
+                  cậy khi khách ghé thăm.
+                </li>
+                <li>
+                  <b>Xây dựng lịch nội dung &amp; đăng bài đều đặn:</b> Lên kế hoạch nội dung theo tuần/tháng
+                  (bài bán hàng, bài chia sẻ giá trị, bài tạo tương tác), đảm bảo nhịp xuất bản ổn định và
+                  đúng khung giờ vàng.
+                </li>
+                <li>
+                  <b>Thiết kế hình ảnh &amp; ứng dụng AI:</b> Thiết kế ảnh bài đăng đồng bộ màu sắc thương
+                  hiệu; ứng dụng AI tạo bối cảnh/ánh sáng đẹp mắt nhưng vẫn giữ nguyên dáng và chi tiết sản
+                  phẩm gốc.
+                </li>
+                <li>
+                  <b>Theo dõi &amp; báo cáo định kỳ:</b> Thống kê lượt tiếp cận, tương tác, tin nhắn và đề
+                  xuất điều chỉnh hướng nội dung cho tháng tiếp theo.
+                </li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Đầu ra cam kết:</b> Fanpage gọn gàng, uy tín, giữ nhịp hiển thị đều đặn trước mắt khách hàng.
+            </p>
+          </article>
+          <article class="plan">
+            <h3>Gói Khởi động Tinh gọn</h3>
+            <p class="hook">Làm một lần, phủ nhiều kênh.</p>
+            <p>
+              <b>Phù hợp với:</b> Homestay, tiệm làm đẹp, shop thời trang hoặc thương hiệu mới bắt đầu muốn
+              phủ diện mạo đồng bộ trên nhiều nền tảng với chi phí tối ưu.
+            </p>
+            <details>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li>
+                  <b>Lên kế hoạch nội dung tháng đa kênh:</b> Xây dựng trục thông điệp thống nhất và phân phối
+                  nội dung linh hoạt trên Facebook, TikTok, Instagram theo chiến lược "làm 1 lần – dùng đa nền
+                  tảng".
+                </li>
+                <li>
+                  <b>Sản xuất hình ảnh AI bám sát sản phẩm gốc:</b> Tối ưu câu lệnh (prompt) để tạo bộ ảnh sản
+                  phẩm/không gian nhất quán về nhận diện thương hiệu, giúp tiết kiệm chi phí thuê studio chụp
+                  lại nhiều lần.
+                </li>
+                <li>
+                  <b>Tối ưu câu chữ &amp; lời kêu gọi hành động (CTA):</b> Viết nội dung đúng tệp khách hàng
+                  mục tiêu, dễ đọc trên điện thoại và dẫn dắt khách hàng tự nhiên về Zalo/Hotline/Inbox.
+                </li>
+                <li>
+                  <b>Bàn giao lịch đăng trực quan:</b> Quản lý toàn bộ nội dung trên Google Sheets để khách
+                  hàng dễ dàng xem trước, duyệt bài và theo dõi tiến độ.
+                </li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Đầu ra cam kết:</b> Hệ thống kênh đồng bộ, chuyên nghiệp, tiết kiệm thời gian tự xoay xở của
+              chủ doanh nghiệp.
+            </p>
+          </article>
+          <article class="plan top">
+            <span class="tag">Gói được khuyên dùng</span>
+            <h3>Gói Tăng trưởng SEO + Kênh</h3>
+            <p class="hook">Chinh phục top Google bằng từ khóa đúng khách cần.</p>
+            <p>
+              <b>Phù hợp với:</b> Doanh nghiệp nội thất, xưởng sản xuất/đồng phục hoặc đơn vị có nhiều mã sản
+              phẩm muốn vừa có khách ngắn hạn trên mạng xã hội, vừa hút khách tìm kiếm bền vững trên Google.
+            </p>
+            <details open>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li>
+                  <b>Triển khai 5 bài chuẩn SEO chuyên sâu/tháng:</b> Nghiên cứu từ khóa thực tế khách hàng
+                  hay tìm kiếm, xây dựng cấu trúc bài chuẩn SEO (tiêu đề, thẻ H2/H3, nội dung hữu ích, tối ưu
+                  hình ảnh) để phủ từ khóa bền vững trên Website.
+                </li>
+                <li>
+                  <b>Duy trì nhịp đăng đều trên kênh:</b> Kết hợp chuỗi bài ngắn/đa kênh đều đặn để kéo lưu
+                  lượng và tăng độ nhận diện song song với Website.
+                </li>
+                <li>
+                  <b>Tối ưu mã sản phẩm (SKU) &amp; danh mục:</b> Rà soát, chuẩn hóa tên gọi, mô tả và loại bỏ
+                  dữ liệu trùng lặp giúp danh mục sản phẩm trên web rõ ràng, dễ tra cứu và tăng tỉ lệ chốt
+                  đơn.
+                </li>
+                <li>
+                  <b>Phân tầng thông điệp theo tệp khách:</b> Tách rõ cách viết cho từng nhóm (ví dụ: khách
+                  B2B/cơ quan/trường học khác với khách mua lẻ/đại lý sỉ).
+                </li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Đầu ra cam kết:</b> Nền tảng tìm kiếm dài hạn trên Google kết hợp độ phủ ổn định trên mạng xã
+              hội, hạn chế phụ thuộc hoàn toàn vào tiền chạy quảng cáo.
+            </p>
+          </article>
+          <article class="plan">
+            <h3>Gói Đồng hành Vận hành</h3>
+            <p class="hook">Có một phòng Marketing mà không cần tự quản.</p>
+            <p>
+              <b>Phù hợp với:</b> Doanh nghiệp truyền thống đã có sẵn Website/Fanpage/TikTok nhưng thiếu người
+              quản lý kỷ luật, cần chuẩn hóa quy trình làm việc như một phòng Marketing thu nhỏ.
+            </p>
+            <details>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li>
+                  <b>Quản trị bảng theo dõi tổng thể:</b> Thiết lập và cập nhật liên tục Google Sheets quản lý
+                  lịch đăng, danh mục mã sản phẩm, trạng thái công việc và tiến độ hoàn thành theo từng ngày.
+                </li>
+                <li>
+                  <b>Phối hợp kỹ thuật &amp; bàn giao:</b> Làm đầu mối phối hợp cùng đội ngũ IT/kỹ thuật để xử
+                  lý lỗi hiển thị, cập nhật sản phẩm lên web, đồng bộ và bàn giao kênh gọn gàng.
+                </li>
+                <li>
+                  <b>Kiểm duyệt chất lượng &amp; quy chuẩn thương hiệu:</b> Đảm bảo bài viết, hình ảnh và
+                  thông số kỹ thuật luôn chính xác, không sai lệch hoặc trùng lặp thông tin.
+                </li>
+                <li>
+                  <b>Báo cáo cuối ngày minh bạch:</b> Gửi báo cáo ngắn gọn cuối mỗi ngày (đầu việc đã xong,
+                  link kết quả thực tế, kế hoạch ngày tiếp theo) giúp chủ doanh nghiệp nắm 100% tiến độ mà
+                  không cần nhắc việc.
+                </li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Đầu ra cam kết:</b> Quy trình vận hành trơn tru, minh bạch số liệu, giảm tải áp lực quản lý
+              nhân sự cho chủ doanh nghiệp.
+            </p>
+          </article>
+          <article class="plan">
+            <h3>Gói Quảng cáo Chuyển đổi</h3>
+            <p class="hook">Mỗi đồng quảng cáo đều phải đo được.</p>
+            <p><b>Phù hợp với:</b> Cơ sở cần thêm khách nhắn tin, gọi điện hoặc đặt phòng.</p>
+            <details>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li>
+                  <b>Chuẩn bị:</b> Xác định tệp khách, ngân sách và cách đo tin nhắn, cuộc gọi, đơn hàng
+                </li>
+                <li><b>Chạy thử:</b> Thử nhiều mẫu nội dung, hình ảnh, tệp khách để tìm mẫu hiệu quả</li>
+                <li><b>Tối ưu:</b> Tắt mẫu kém, tăng ngân sách cho mẫu tốt</li>
+                <li><b>Báo cáo:</b> Chi phí, số khách liên hệ và chi phí trên mỗi khách</li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Cam kết có điều kiện:</b> Sau giai đoạn chạy thử, hai bên chốt mục tiêu chuyển đổi bằng văn
+              bản. Chưa đạt, tôi tối ưu tiếp không tính thêm phí dịch vụ.
+            </p>
+          </article>
+          <article class="plan">
+            <h3>Gói Kèm 1–1 Chạy Quảng cáo</h3>
+            <p class="hook">Học trên chính sản phẩm của bạn, kèm đến khi tự chạy được.</p>
+            <p><b>Phù hợp với:</b> Chủ shop, chủ cơ sở hoặc nhân viên muốn tự làm quảng cáo.</p>
+            <details>
+              <summary>Hạng mục triển khai chi tiết</summary>
+              <ul>
+                <li><b>Nền tảng:</b> Thiết lập tài khoản, chọn mục tiêu, tệp khách và ngân sách</li>
+                <li><b>Nội dung:</b> Viết bài và chọn hình ảnh cho quảng cáo</li>
+                <li><b>Thực chiến:</b> Cùng chạy chiến dịch thật, đọc số liệu và tối ưu</li>
+                <li><b>Đồng hành:</b> Sửa lỗi 1–1 trong quá trình chạy</li>
+              </ul>
+            </details>
+            <p class="out">
+              <b>Cam kết:</b> Kèm đến khi bạn tự lên, đọc số và tối ưu được một chiến dịch thật.
+            </p>
+          </article>
+        </div>
+        <p class="terms">
+          Mục tiêu top từ khóa, lượt xem hay chuyển đổi được thống nhất riêng theo ngành, ngân sách và thời
+          gian. Thứ hạng và độ lan truyền còn phụ thuộc vào thuật toán của nền tảng. Phí quảng cáo trả cho nền
+          tảng không nằm trong phí dịch vụ.
+        </p>
+      </section>
+      <div class="w">
+        <div class="cta" id="lien-he">
+          <div>
+            <h2>Rà soát kênh miễn phí 15 phút</h2>
+            <p>Liên hệ trực tiếp để nhận đề xuất phù hợp quy mô doanh nghiệp của bạn.</p>
+          </div>
+          <div class="btns">
+            <a class="btn main" href="mailto:thanhthanh223344a@gmail.com">Gửi email trao đổi</a
+            ><a class="btn" href="https://zalo.me/0934450089">Nhắn Zalo</a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>© 2026 Thanh Nguyễn — Marketing Tinh Gọn &amp; Ứng Dụng AI</footer>
+  </body>
 </html>
